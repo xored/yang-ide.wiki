@@ -10,6 +10,10 @@ To install YANG ide you need:
 
 Then you could install YANG-IDE plugins from our update site: http://download.xored.com/yang/
 
+Or Using zipped update site from here: 
+
+1. M1 week 1 build - [yangide-m1.w1.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w1.update-site.zip)
+
 Please refer to this guide to [install YANG-IDE](Installing)
 
 ## Project creating guide's: 
