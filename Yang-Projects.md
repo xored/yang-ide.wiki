@@ -6,6 +6,8 @@ Yang IDE have Maven enabled project wizard generator so it is easy to create new
 
 2. After pressing Next, we will be able to choose available generators.
 By default we provide one generator for opendaylight source generator.
+Also we provide sample yang file generation option available on this page.
+
 ![](https://github.com/xored/yang-ide/wiki/images/wizard2.png)
 
 3. On next page we could select project location or skip archetype selection page.
@@ -21,4 +23,4 @@ By default we provide one generator for opendaylight source generator.
 ![](https://github.com/xored/yang-ide/wiki/images/editor_open.png)
 
 # Importing existing project
-We also could import project with already contained yang files using maven.
+Alternatively we could import existing project using maven import wizard.
