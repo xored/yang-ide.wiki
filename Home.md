@@ -13,4 +13,4 @@ Yang-file editor are associated to any ".yang" file located in eclipse projects.
 
 Syntax coloring could be modified using Eclipse Preferences dialog YANG section.
 
-![](https://github.com/xored.yang-ide/wiki/images/preferences.png)
+![](https://github.com/xored/yang-ide/wiki/images/preferences.png)
