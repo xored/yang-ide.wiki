@@ -3,14 +3,14 @@ Yang IDE documentation.
 ## Installation guide
 
 To install YANG ide you need:
+
 1. Java 1.7
 2. Eclipse 3.7-4.4
 2. M2E 1.4-1.5
 
-Then you could install Yang-IDE plugins from our update site: http://download.xored.com/yang/
+Then you could install YANG-IDE plugins from our update site: http://download.xored.com/yang/
 
-Please refer to this guide to install Yang-IDE.
-[Installing Yang-Ide](Installing)
+Please refer to this guide to [install YANG-IDE](Installing)
 
 ## Project creating guide's: 
 
@@ -19,7 +19,7 @@ Please refer to this guide to install Yang-IDE.
 
 ## Yang File editor.
 
-Yang-file editor are associated to any ".yang" file located in eclipse projects. Right now it have basic syntax coloring. 
+YANG-file editor are associated to any ".yang" file located in eclipse projects. Right now it have basic syntax coloring. 
 
 ![](https://github.com/xored/yang-ide/wiki/images/editor_open.png)
 
