@@ -1,1 +1,1 @@
-Welcome to the yang-ide wiki!
+Yang IDE documentation.
