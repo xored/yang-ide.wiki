@@ -1,4 +1,3 @@
-## Using Yang Project Wizard.
 Yang IDE have Maven enabled project wizard generator so it is easy to create new yang project using it.
 
 1. To Create project we need to open "New Project Wizard".
@@ -21,6 +20,3 @@ Also we provide sample yang file generation option available on this page.
 
 6. And finally we got new Yang enabled project.
 ![](https://github.com/xored/yang-ide/wiki/images/editor_open.png)
-
-# Importing existing project
-Alternatively we could import existing project using maven import wizard.
