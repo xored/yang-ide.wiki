@@ -13,6 +13,7 @@ Then you could install YANG-IDE plugins from our update site: http://download.xo
 Or Using zipped update site from here: 
 
 1. M1 week 1 build - [yangide-m1.w1.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w1.update-site.zip)
+2. M1 week 2 build - [yangide-m1.w1.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w2.update-site.zip)
 
 Please refer to this guide to [install YANG-IDE](Installing)
 
