@@ -6,6 +6,8 @@
  * `uses` groupings
  * `import` module
  * `include` submodule
+* Smart paste 
+* Comment actions (toggle, block)
 
 # Case Studies
 ## Maven dependencies 
