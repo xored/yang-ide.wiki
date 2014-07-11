@@ -8,9 +8,7 @@ To install YANG ide you need:
 2. Eclipse 3.7-4.4
 2. M2E 1.4-1.5
 
-Then you could install YANG-IDE plugins from our update site: https://github.com/xored/yang-ide/wiki/repository/
-
-Or Using zipped update site from here: 
+Then you could install YANG-IDE plugins from zipped update sited below:
 
 1. M1 week 1 build - [yangide-m1.w1.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w1.update-site.zip)
 2. M1 week 2 build - [yangide-m1.w1.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w2.update-site.zip)
