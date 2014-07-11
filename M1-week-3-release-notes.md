@@ -1,4 +1,4 @@
-# Released Features
+# Features included in release
 * YANG files in maven dependencies
 * Syntax and validation errors
 * Advanced Completion:
