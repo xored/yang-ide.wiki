@@ -52,8 +52,10 @@
 
 ## Smart paste
 1. Copy statement (either single- or multi-line)
+![](https://github.com/xored/yang-ide/wiki/images/SmartPaste1.png)
 2. Put the cursor to the any position of some scope block and paste statement
 3. Statement will be pasted with correct indentation
+![](https://github.com/xored/yang-ide/wiki/images/SmartPaste2.png)
 
 ## Comment actions
 1. `Ctrl+/` or `Source` -> `Toggle comment` to comment current line or selection with `//` 
