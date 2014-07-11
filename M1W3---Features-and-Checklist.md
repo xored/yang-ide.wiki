@@ -20,11 +20,6 @@
 5. Hold `Ctrl` or `CMD` key and click on `uses flow-statistics` statement - IDE select `flow-statistics` group in the editor
 6. Click on `Link with Editor` toolbar button to automatically navigate yang file in JAR dependencies
 
-## Comment actions
-1. `Ctrl+/` or "Source" -> "Toggle comment" to comment current line or selection with "//" 
-2. `Ctrl+Shift+/` or "Source" -> "Add Block comment" to comment current selection with block comment "/* */" 
-3. `Ctrl+Shift+\` or "Source" -> "Remove Block comment" to uncomment current selection
-
 ## Syntax and validation errors
 1. Find `grouping flow-statistics` statement in `opendaylight-flow-statistics.yang`
 2. Change to `group ing flow-statistics`
@@ -46,8 +41,22 @@
  1. List of available grouping will be displayed
 3. Put cursor position after `type` word and press completion hotkey
  1. List of available types will be displayed
+4. Put cursor position after `include` word and press completion hotkey
+ 1. List of available submodules will be displayed
+5. Put cursor position after `belongs-to` word and press completion hotkey
+ 1. List of available modules will be displayed
+6. Put cursor position after `type` or `uses` word and press completion hotkey
+ 1. List of available types or groupings will be displayed (including types or groupings contained in imported modules or submodules)
+7. Put cursor position to any empty space in some scoped block and press completion hotkey
+ 1. List of syntactically available at this position only keywords will be displayed
 
 ## Smart paste
 1. Copy statement (either single- or multi-line)
 2. Put the cursor to the any position of some scope block and paste statement
 3. Statement will be pasted with correct indentation
+
+## Comment actions
+1. `Ctrl+/` or `Source` -> `Toggle comment` to comment current line or selection with `//` 
+2. `Ctrl+Shift+/` or `Source` -> `Add Block comment` to comment current selection with block comment `/**/` 
+3. `Ctrl+Shift+\` or `Source` -> `Remove Block comment` to uncomment current selection
+
