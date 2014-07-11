@@ -1,3 +1,5 @@
+Yang IDE week 3 build: [yangide-m1.w1.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w2.update-site.zip)
+
 # Features included in release
 * YANG files in maven dependencies
 * Syntax and validation errors
@@ -61,4 +63,3 @@
 1. `Ctrl+/` or `Source` -> `Toggle comment` to comment current line or selection with `//` 
 2. `Ctrl+Shift+/` or `Source` -> `Add Block comment` to comment current selection with block comment `/**/` 
 3. `Ctrl+Shift+\` or `Source` -> `Remove Block comment` to uncomment current selection
-
