@@ -17,29 +17,34 @@
 4. Hold `Ctrl` or `CMD` key and click on `yang-ext` in import statement - IDE opens yang-ext.yang file from dependent JAR file
 5. Hold `Ctrl` or `CMD` key and click on `uses flow-statistics` statement - IDE select `flow-statistics` group in the editor
 6. Click on `Link with Editor` toolbar button to automatically navigate yang file in JAR dependencies
+
 ## Comment actions
 1. Select code block and press `Ctrl+\`
 2. Click "Toggle Comment" in editor context menu
+
 ## Syntax and validation errors
 1. Find `grouping flow-statistics` statement in `opendaylight-flow-statistics.yang`
 2. Change to `group ing flow-statistics`
-2.1 Syntax Error will be highlighted in the editor, no problem markers are created
+ 1. Syntax Error will be highlighted in the editor, no problem markers are created
 3. Save file
-3.1 Problem markers with Syntax errors will be created
+ 1. Problem markers with Syntax errors will be created
 4. Revert changes and save again
-4.1 Errors will be clear
+ 1. Errors will be clear
+
 ### Maven validation error
 1. Create another grouping with the same name
 2. M2E error will display in problems view
 3. Open Error Logs view, detailed stack trace with reason of error will be displayed
+
 ## Advanced Completion
 1. Put cursor position after `import` word and press completion hotkey
-1.1 List of available imports will be displayed
+ 1. List of available imports will be displayed
 2. Put cursor position after `uses` word and press completion hotkey
-2.1 List of available grouping will be displayed
+ 1. List of available grouping will be displayed
 3. Put cursor position after `type` word and press completion hotkey
-3.1 List of available types will be displayed
+ 1. List of available types will be displayed
+
 ## Smart paste
 1. Copy statement
 2. Put cursor at begin of line of `grouping` block a paste statement
-3. Statement will be pasted with correct identation
+3. Statement will be pasted with correct indentation
