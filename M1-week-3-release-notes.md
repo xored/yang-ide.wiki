@@ -39,6 +39,8 @@ Yang IDE week 3 build: [yangide-m1.w1.update-site.zip](https://github.com/xored/
 ## Advanced Completion
 1. Put cursor position after `import` word and press completion hotkey
  1. List of available imports will be displayed
+![](https://github.com/xored/yang-ide/wiki/images/ImportCompletion1.png)
+![](https://github.com/xored/yang-ide/wiki/images/ImportCompletion2.png)
 2. Put cursor position after `uses` word and press completion hotkey
  1. List of available grouping will be displayed
 3. Put cursor position after `type` word and press completion hotkey
@@ -51,6 +53,7 @@ Yang IDE week 3 build: [yangide-m1.w1.update-site.zip](https://github.com/xored/
  1. List of available types or groupings will be displayed (including types or groupings contained in imported modules or submodules)
 7. Put cursor position to any empty space in some scoped block and press completion hotkey
  1. List of syntactically available at this position only keywords will be displayed
+![](https://github.com/xored/yang-ide/wiki/images/ScopeCompletion.png)
 
 ## Smart paste
 1. Copy statement (either single- or multi-line)
@@ -63,3 +66,5 @@ Yang IDE week 3 build: [yangide-m1.w1.update-site.zip](https://github.com/xored/
 1. `Ctrl+/` or `Source` -> `Toggle comment` to comment current line or selection with `//` 
 2. `Ctrl+Shift+/` or `Source` -> `Add Block comment` to comment current selection with block comment `/**/` 
 3. `Ctrl+Shift+\` or `Source` -> `Remove Block comment` to uncomment current selection
+![](https://github.com/xored/yang-ide/wiki/images/Comment1.png)
+![](https://github.com/xored/yang-ide/wiki/images/Comment2.png)
