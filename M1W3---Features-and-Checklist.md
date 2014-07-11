@@ -1,4 +1,4 @@
-# Realized Features
+# Released Features
 * YANG files in maven dependencies
 * Syntax and validation errors
 * Advanced Completion:
@@ -6,8 +6,10 @@
  * `uses` groupings
  * `import` module
  * `include` submodule
+ * complete structure according to lexical rules (for example leaf after container node)
 * Smart paste 
 * Comment actions (toggle, block)
+
 
 # Case Studies
 ## Maven dependencies 
@@ -19,8 +21,9 @@
 6. Click on `Link with Editor` toolbar button to automatically navigate yang file in JAR dependencies
 
 ## Comment actions
-1. Select code block and press `Ctrl+\`
-2. Click "Toggle Comment" in editor context menu
+1. `Ctrl+/` or "Source" -> "Toggle comment" to comment current line or selection with "//" 
+2. `Ctrl+Shift+/` or "Source" -> "Add Block comment" to comment current selection with block comment "/* */" 
+3. `Ctrl+Shift+\` or "Source" -> "Remove Block comment" to uncomment current selection
 
 ## Syntax and validation errors
 1. Find `grouping flow-statistics` statement in `opendaylight-flow-statistics.yang`
@@ -45,6 +48,6 @@
  1. List of available types will be displayed
 
 ## Smart paste
-1. Copy statement
-2. Put cursor at begin of line of `grouping` block a paste statement
+1. Copy statement (either single- or multi-line)
+2. Put the cursor to the any position of some scope block and paste statement
 3. Statement will be pasted with correct indentation
