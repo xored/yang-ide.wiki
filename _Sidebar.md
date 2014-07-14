@@ -1,6 +1,6 @@
 * [Home](Home)
 * First Steps
-  * [Installation Guide](Installation)
+  * [Installation Guide](Installing)
   * [Import Project](Import Project)
   * [Create Project](Create Project)
 * New and Noteworthy
