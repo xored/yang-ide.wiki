@@ -19,7 +19,12 @@ Using a git client clone the project by the following command:
   * yang-ide/product/target-platform
 
 # Configure Eclipse
-Navigate to the project `target-platform`, open `com.cisco.yangide.target-platform.target`, after Eclipse will resolve all dependecies click on "Set as Target Platform" 
+
+## Set Target Platform
+Navigate to the project `target-platform`, open `com.cisco.yangide.target-platform.target`, after Eclipse will resolve all dependencies click on "Set as Target Platform"
+
+## Set Code Style
+ 
 
 
  
