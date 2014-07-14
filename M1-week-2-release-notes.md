@@ -1,4 +1,5 @@
 # M1 W2 Build features:
+Yang IDE week 2 build: [yangide-m1.w2.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w2.update-site.zip)
 
 ## M2E Yang plugin improvements
 * We have option in preferences to clear yang generated files before new generation phase are executed.
