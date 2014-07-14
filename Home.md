@@ -1,12 +1,14 @@
 Yang IDE documentation.
 
-## Installation guide
+## Requirements
 
 To install YANG ide you need:
 
 1. Java 1.7
 2. Eclipse 3.7-4.4
 2. M2E 1.4-1.5
+
+## Repository
 
 Then you could install YANG-IDE plugins from
 ### Update site: http://dl.xored.com/yang/repository
