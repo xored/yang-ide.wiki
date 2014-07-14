@@ -1,4 +1,4 @@
-Yang IDE week 3 build: [yangide-m1.w1.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w2.update-site.zip)
+Yang IDE week 3 build: [yangide-m1.w3.update-site.zip](https://github.com/xored/yang-ide/wiki/builds/yangide-m1.w3.update-site.zip)
 
 # Features included in release
 * YANG files in maven dependencies
