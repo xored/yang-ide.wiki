@@ -20,18 +20,3 @@ Please refer to this guide to [install YANG-IDE](Installing)
 ## Demos
 
 Here few demo's showing current implemented list of features: [Demo Videos](Demo Videos)
-
-## Project creating guide's: 
-
-1. [Create Project](Create Project)
-2. [Import Project](Import Project)
-
-## Yang File editor.
-
-YANG-file editor are associated to any ".yang" file located in eclipse projects. Right now it have basic syntax coloring. 
-
-![](https://github.com/xored/yang-ide/wiki/images/editor_open.png)
-
-Syntax coloring could be modified using Eclipse Preferences dialog YANG section.
-
-![](https://github.com/xored/yang-ide/wiki/images/preferences.png)
