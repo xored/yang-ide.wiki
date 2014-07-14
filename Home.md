@@ -18,7 +18,7 @@ Please refer to this guide to [install YANG-IDE](Installing)
 
 ## Demos
 
-Here few demo's showing current implemented list of features: [Demos](Demos)
+Here few demo's showing current implemented list of features: [Demo Videos](Demo Videos)
 
 ## Project creating guide's: 
 
