@@ -37,7 +37,10 @@ Navigate to the project `target-platform`, open `com.cisco.yangide.target-platfo
 * Execute `mvn package` console command
 * The result of the build will be placed in `yang-ide/product/update-site/target/repository`
 
-# Run Eclipse in Development Mode
+# Run YANG IDE from Eclipse Development Environment
+* Select `Run->Run Configuration...` in the main menu
+* Create a new eclipse application under the category `Eclipse Application`
+* Click `Run` button
 
 
 
