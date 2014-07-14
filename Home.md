@@ -16,6 +16,10 @@ Then you could install YANG-IDE plugins from zipped update sited below:
 
 Please refer to this guide to [install YANG-IDE](Installing)
 
+## Demos
+
+Here few demo's showing current implemented list of features: [Demos](Demos)
+
 ## Project creating guide's: 
 
 1. [Create Project](Create Project)
