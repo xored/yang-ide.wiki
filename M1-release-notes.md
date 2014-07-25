@@ -53,7 +53,7 @@ Yang IDE M1 release build:
 ![](images/m1/code_completion_uses.png)
 
 ### Code completion for imports and includes
-![](images/m1/code_completion_imports.png)
+![](images/m1/code_completion_import.png)
 
 ## Code Formatter
 ![](images/m1/pref_formatter.png)
