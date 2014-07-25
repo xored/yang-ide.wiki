@@ -11,7 +11,7 @@ To install YANG ide you need:
 ## Repository
 
 Then you could install YANG-IDE plugins from
-### Update site: http://dl.xored.com/yang/repository
+### Update site: http://dl.xored.com/yang/releases
 ### Zipped update sited below:
 
 ### Releases
