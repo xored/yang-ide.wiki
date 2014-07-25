@@ -1,5 +1,5 @@
 # Repository
-YANG-IDE could be installed from repository: http://dl.xored.com/yang/repository
+YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
 
 ## Installing step1
 Use Eclipse Install dialog.
