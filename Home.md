@@ -7,6 +7,7 @@ To install YANG ide you need:
 1. Java 1.7
 2. Eclipse 3.7-4.4
 3. M2E 1.4-1.5
+4. EMF 2.5
 
 If You use Eclipse prior 4.4, you need install the following additional dependencies:
 
