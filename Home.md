@@ -11,8 +11,9 @@ To install YANG ide you need:
 
 If You use Eclipse prior 4.4, you need install the following additional dependencies:
 
-1. EMF Compare Core - 3.0.0.201406111328 - http://download.eclipse.org/modeling/emf/compare/updates/releases/
-2. Graphiti (Incubation) - 0.11.0.v20140528-0646 - http://download.eclipse.org/graphiti/updates/0.11.0
+1. EMF >= 2.5 - http://download.eclipse.org/modeling/emf/updates/releases/
+2. EMF Compare Core >= 3.0.0 - http://download.eclipse.org/modeling/emf/compare/updates/releases/
+3. Graphiti (Incubation) >= 0.11 - http://download.eclipse.org/graphiti/updates/0.11.0
 
 ## Repository
 
