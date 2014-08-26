@@ -6,7 +6,11 @@ To install YANG ide you need:
 
 1. Java 1.7
 2. Eclipse 3.7-4.4
-2. M2E 1.4-1.5
+3. M2E 1.4-1.5
+
+If You use Eclipse prior 4.4, you need install the following additional dependencies:
+1. EMF Compare Core - 3.0.0.201406111328 - http://download.eclipse.org/modeling/emf/compare/updates/releases/
+2. Graphiti (Incubation) - 0.11.0.v20140528-0646 - http://download.eclipse.org/graphiti/updates/0.11.0
 
 ## Repository
 
