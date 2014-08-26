@@ -1,4 +1,5 @@
 # Yang Model Diagram Editor
+
 ![diagram-editor.png](images/m2/diagram/diagram-editor.png)
 
 ## Source and Diagram mode
@@ -8,7 +9,9 @@ The editor support two modes for editing Yang file:
 
 ## Diagram View
 Diagram view displays module structure in visual manner with references between `uses` and `grouping` items.
+
 ![diagram-editor-view.png](images/m2/diagram/diagram-editor-view.png)
+
 The view allows the following opperation:
 * Direct edit name of the item
 * Delete item from module
@@ -17,14 +20,17 @@ The view allows the following opperation:
 
 ## Module Information Panel
 Module information panel displays all information about module and allows edit this information like change module meta information (Contacts, Organization), modify imports or edit module revision.
+
 ![diagram-editor-info.png](images/m2/diagram/diagram-editor-info.png)
 
 ## Property view
 Property view displays properties of the selected item in the diagram editor and allows modify this property in convenient form.
+
 ![diagram-editor-properties.png](images/m2/diagram/diagram-editor-properties.png)
 
 ## Palette
 Palette display set of Yang items available to insert into the diagram editor.
+
 ![diagram-editor-palette.png](images/m2/diagram/diagram-editor-palette.png)
 
 ## Visual Refactoring
