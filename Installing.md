@@ -37,6 +37,7 @@ Now we can continue installing Yang-IDE by selecting all items from list.
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
 Please be sure option "Contact all update sites during install to find required software" are checked.
+
 ![](https://github.com/xored/yang-ide/wiki/images/install_contact_update_sites.png)
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step3.png)
