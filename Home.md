@@ -4,7 +4,7 @@ Yang IDE documentation.
 Please refer to [install YANG-IDE](Installing) for list of requirements.
 
 ## Repository
-You could install YANG-IDE plugins from repository: http://dl.xored.com/yang/releases
+You could install YANG-IDE plugins from repository: `http://dl.xored.com/yang/releases/1.1.0`
 
 ## Features
 
