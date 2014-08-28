@@ -14,18 +14,17 @@ Use Eclipse Install dialog and specify install location: http://dl.xored.com/yan
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
-## Step 2 - Configuring Eclipse installation for Yang-IDE installation.
+## (!) Step 2 - Configuring Eclipse installation for Yang-IDE installation.
 
-This step ins only required for Eclipse version prior to Eclipse 4.4.
-Please click on "Available Software Sites button" ![](https://github.com/xored/yang-ide/wiki/images/install_contact_update_sites.png)
+(!) This step is required only for Eclipse version prior to Eclipse 4.4.
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step2.png)
 
 In opened preference dialog we need to add following repositories:
-1. M2E - http://download.eclipse.org/technology/m2e/releases
-2. Orbit - http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/
-2. EMF Compare Core - http://download.eclipse.org/modeling/emf/compare/updates/releases/
-3. Graphiti - http://download.eclipse.org/graphiti/updates/0.11.0
+* 1. M2E - http://download.eclipse.org/technology/m2e/releases
+* 2. Orbit - http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/
+* 3. EMF Compare Core - http://download.eclipse.org/modeling/emf/compare/updates/releases/
+* 4. Graphiti - http://download.eclipse.org/graphiti/updates/0.11.0
 
 After all dependencies are added we could apply changes and close preference page.
 
@@ -36,5 +35,7 @@ Now we can continue installing Yang-IDE by selecting all items from list.
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
 Please be sure option "Contact all update sites during install to find required software" are checked.
+![](https://github.com/xored/yang-ide/wiki/images/install_contact_update_sites.png)
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step3.png)
+Now clicking Next, Next Yang-IDE will be installed.
