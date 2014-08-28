@@ -6,6 +6,10 @@ Please refer to [install YANG-IDE](Installing) for list of requirements.
 ## Repository
 You could install YANG-IDE plugins from repository: http://dl.xored.com/yang/releases
 
+## Features
+
+Feature's are here [Features](Features)
+
 ## Demos
 
 Here few demo's showing current implemented list of features: [Demo Videos](Demo Videos)
