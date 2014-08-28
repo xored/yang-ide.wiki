@@ -1,5 +1,3 @@
-# Yang Model Diagram Editor
-
 ![diagram-editor.png](images/m2/diagram/diagram-editor.png)
 
 ## Source and Diagram mode
