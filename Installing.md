@@ -12,14 +12,14 @@ YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
 ## Step 1
 Use Eclipse Install dialog and specify install location: http://dl.xored.com/yang/releases
 
-![](https://github.com/xored/yang-ide/wiki/images/install0.png)
+![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
 ## Step 2 - Configuring Eclipse installation for Yang-IDE installation.
 
 This step ins only required for Eclipse version prior to Eclipse 4.4.
-Please click on "Available Software Sites button" ![]()
+Please click on "Available Software Sites button" ![](https://github.com/xored/yang-ide/wiki/images/install_contact_update_sites.png)
 
-![](https://github.com/xored/yang-ide/wiki/images/install_preferences.png)
+![](https://github.com/xored/yang-ide/wiki/images/install_step2.png)
 
 In opened preference dialog we need to add following repositories:
 1. M2E - http://download.eclipse.org/technology/m2e/releases
@@ -33,8 +33,8 @@ After all dependencies are added we could apply changes and close preference pag
 
 Now we can continue installing Yang-IDE by selecting all items from list.
 
-![](https://github.com/xored/yang-ide/wiki/images/install1.png)
+![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
 Please be sure option "Contact all update sites during install to find required software" are checked.
 
-![](https://github.com/xored/yang-ide/wiki/images/install2.png)
+![](https://github.com/xored/yang-ide/wiki/images/install_step3.png)
