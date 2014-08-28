@@ -15,7 +15,7 @@ Use Eclipse Install dialog and specify install location: http://dl.xored.com/yan
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
-## (!) Step 2 - Configuring Eclipse installation for Yang-IDE installation.
+## Step 2 - Configuring Eclipse. Prior to 4.4
 
 (!) This step is required only for Eclipse version prior to Eclipse 4.4.
 
@@ -29,7 +29,7 @@ In opened preference dialog we need to add following repositories:
 
 After all dependencies are added we could apply changes and close preference page.
 
-# Step 3 - selecting Yang components.
+# Step 3 - Selecting Yang components.
 
 Now we can continue installing Yang-IDE by selecting all items from list.
 
