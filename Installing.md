@@ -12,6 +12,7 @@ YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
 
 ## Step 1
 Use Eclipse Install dialog and specify install location: http://dl.xored.com/yang/releases
+(Window->Install new software)
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
