@@ -42,3 +42,15 @@ Please be sure option "Contact all update sites during install to find required 
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step3.png)
 Now clicking Next, Next Yang-IDE will be installed.
+
+# Font and Diagram rendering issues.
+
+* Under OS X with dialog font "Helvetica Neure" 11 points we see following situation on diagrams:
+![](https://github.com/xored/yang-ide/wiki/images/diagram_issue.png)
+
+This issue is relevant for Eclipse 3.7,3.8 - they use this font by default. Other Eclipse versions use different font size.
+
+If you see same situation please increase font size to 12 or other in Eclipse->Preferences->General->Appearance->Colors and Fonts->Dialog font.
+
+![](https://github.com/xored/yang-ide/wiki/images/preferences_font.png)
+
