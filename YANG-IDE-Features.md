@@ -25,7 +25,7 @@
  * Inline Grouping
  * Extract Grouping
  * Change Revision
-* [Diagram Model Editor] (Diagram Model Editor)
+* [Diagram Model Editor] (Diagram Editor)
  * 2-way synchronization between source code and diagram view
  * Update YANG element properties from diagram view
  * Visual decoration of YANG hierarchy and `uses` relationship
