@@ -1,10 +1,40 @@
 # Repository
 YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
 
-## Installing step1
-Use Eclipse Install dialog.
+# Requirements
+* Java 1.7 or greater.
+* Eclipse 3.7 or greater (Eclipse 4.4 are recommended).
+* EMF 2.5 or greater.
+* EMF Compare 3.0 or greater.
+* GEF and Graphiti frameworks.
+
+
+## Step 1
+Use Eclipse Install dialog and specify install location: http://dl.xored.com/yang/releases
 
 ![](https://github.com/xored/yang-ide/wiki/images/install0.png)
+
+## Step 2 - Configuring Eclipse installation for Yang-IDE installation.
+
+This step ins only required for Eclipse version prior to Eclipse 4.4.
+Please click on "Available Software Sites button" ![]()
+
+![](https://github.com/xored/yang-ide/wiki/images/install_preferences.png)
+
+In opened preference dialog we need to add following repositories:
+1. M2E - http://download.eclipse.org/technology/m2e/releases
+2. Orbit - http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/
+2. EMF Compare Core - http://download.eclipse.org/modeling/emf/compare/updates/releases/
+3. Graphiti - http://download.eclipse.org/graphiti/updates/0.11.0
+
+After all dependencies are added we could apply changes and close preference page.
+
+# Step 3 - selecting Yang components.
+
+Now we can continue installing Yang-IDE by selecting all items from list.
+
 ![](https://github.com/xored/yang-ide/wiki/images/install1.png)
 
-And after 3steps, Eclipse ask for restart. Please choose Yes. After restart Yang features will be available.
+Please be sure option "Contact all update sites during install to find required software" are checked.
+
+![](https://github.com/xored/yang-ide/wiki/images/install2.png)
