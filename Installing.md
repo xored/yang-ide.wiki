@@ -2,11 +2,12 @@
 YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
 
 # Requirements
-* Java 1.7 or greater.
-* Eclipse 3.7 or greater (Eclipse 4.4 are recommended).
-* EMF 2.5 or greater.
-* EMF Compare 3.0 or greater.
-* GEF and Graphiti frameworks.
+* 1. Java 1.7 or greater.
+* 2. Eclipse 3.7 or greater (Eclipse 4.4 are recommended).
+* 3. EMF 2.5 or greater.
+* 4. EMF Compare 3.0 or greater.
+* 5. GEF and Graphiti frameworks.
+* 6. M2E 1.4 ad greater.
 
 
 ## Step 1
