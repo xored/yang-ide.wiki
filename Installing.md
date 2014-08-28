@@ -52,5 +52,5 @@ This issue is relevant for Eclipse 3.7,3.8 - they use this font by default. Othe
 
 If you see same situation please increase font size to 12 or other in Eclipse->Preferences->General->Appearance->Colors and Fonts->Dialog font.
 
-![](https://github.com/xored/yang-ide/wiki/images/preferences_font.png)
+![](https://github.com/xored/yang-ide/wiki/images/preferences_settings.png)
 
