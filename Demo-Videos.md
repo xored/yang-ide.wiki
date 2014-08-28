@@ -7,5 +7,5 @@
 # 4. 1.0.0-4 demo. 
 [![Demo4](http://img.youtube.com/vi/edOvQRAGvVA/0.jpg)](http://www.youtube.com/watch?v=edOvQRAGvVA)
 
-# 5. 1.1.0-1 demo. 
+# 5. 1.1.0-1 Refactoring and Model Editor.
 [![Demo5](http://img.youtube.com/vi/tPDsU8aOUS4/0.jpg)](http://www.youtube.com/watch?v=tPDsU8aOUS4)
