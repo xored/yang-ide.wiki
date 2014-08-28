@@ -7,6 +7,6 @@
 * New and Noteworthy
   * [1.0.0 M1 release notes](M1 release notes)
   * [1.1.0 M2 release notes](1.1.0 release notes)
-* [Features] (Features)
+* [Features] (YANG IDE Features
 * Developer Documentation
  * [Setup and build](Setup and build)
