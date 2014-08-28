@@ -7,7 +7,7 @@ YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
 * 3. EMF 2.5 or greater.
 * 4. EMF Compare 3.0 or greater.
 * 5. GEF and Graphiti frameworks.
-* 6. M2E 1.4 ad greater.
+* 6. M2E 1.4 or greater.
 
 
 ## Step 1
