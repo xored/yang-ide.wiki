@@ -1,5 +1,5 @@
 # Repository
-YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
+YANG-IDE could be installed from repository: **`http://dl.xored.com/yang/releases/`**
 
 # Requirements
 * 1. Java 1.7 or greater.
@@ -11,7 +11,7 @@ YANG-IDE could be installed from repository: http://dl.xored.com/yang/releases
 
 
 ## Step 1
-Use Eclipse Install dialog and specify install location: http://dl.xored.com/yang/releases
+Use Eclipse Install dialog and specify install location: **`http://dl.xored.com/yang/releases/`**
 (Window->Install new software)
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
@@ -23,10 +23,10 @@ Use Eclipse Install dialog and specify install location: http://dl.xored.com/yan
 ![](https://github.com/xored/yang-ide/wiki/images/install_step2.png)
 
 In opened preference dialog we need to add following repositories:
-* 1. M2E - http://download.eclipse.org/technology/m2e/releases
-* 2. Orbit - http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/
-* 3. EMF Compare Core - http://download.eclipse.org/modeling/emf/compare/updates/releases/
-* 4. Graphiti - http://download.eclipse.org/graphiti/updates/0.11.0
+* 1. M2E - **`http://download.eclipse.org/technology/m2e/releases`**
+* 2. Orbit - **`http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/`**
+* 3. EMF Compare Core - **`http://download.eclipse.org/modeling/emf/compare/updates/releases/`**
+* 4. Graphiti - **`http://download.eclipse.org/graphiti/updates/0.11.0`**
 
 After all dependencies are added we could apply changes and close preference page.
 
@@ -43,7 +43,8 @@ Please be sure option "Contact all update sites during install to find required 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step3.png)
 Now clicking Next, Next Yang-IDE will be installed.
 
-# Font and Diagram rendering issues.
+# Known issues
+## Font and Diagram rendering issues.
 
 * Under OS X with dialog font "Helvetica Neure" 11 points we see following situation on diagrams:
 
@@ -54,4 +55,3 @@ This issue is relevant for Eclipse 3.7,3.8 - they use this font by default. Othe
 If you see same situation please increase font size to 12 or other in Eclipse->Preferences->General->Appearance->Colors and Fonts->Dialog font.
 
 ![](https://github.com/xored/yang-ide/wiki/images/font_settings.png)
-
