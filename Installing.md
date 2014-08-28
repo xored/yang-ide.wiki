@@ -1,5 +1,5 @@
 # Repository
-YANG-IDE could be installed from repository: **`http://dl.xored.com/yang/releases/`**
+YANG-IDE could be installed from repository: **`http://dl.xored.com/yang/releases/1.1.0`**
 
 # Requirements
 * 1. Java 1.7 or greater.
@@ -11,7 +11,7 @@ YANG-IDE could be installed from repository: **`http://dl.xored.com/yang/release
 
 
 ## Step 1
-Use Eclipse Install dialog and specify install location: **`http://dl.xored.com/yang/releases/`**
+Use Eclipse Install dialog and specify install location: **`http://dl.xored.com/yang/releases/1.1.0`**
 (Window->Install new software)
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
