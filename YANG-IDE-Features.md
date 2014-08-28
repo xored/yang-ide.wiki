@@ -1,4 +1,3 @@
-# YANG IDE Features
 * [M2E Integration] (M2E Integration)
  * Import maven project
  * Handle `yang-maven-plugin` lifecycle
