@@ -12,7 +12,7 @@ Feature's are here [Features](Features)
 
 _Code Completion_
 
-![code completion] (images/code-completion.gif)
+![code completion] (wiki/images/code-completion.gif)
 
 ## Demos
 
