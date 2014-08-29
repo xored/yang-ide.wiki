@@ -14,6 +14,10 @@ _Code Completion_
 
 ![code completion] (wiki/images/code-completion.gif)
 
+_Diagram Editor_
+
+![diagram editor] (wiki/images/diagram_editor.gif)
+
 ## Demos
 
 Here few demo's showing current implemented list of features: [Demo Videos](Demo Videos)
