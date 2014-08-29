@@ -8,9 +8,11 @@ You could install YANG-IDE plugins from repository: `http://dl.xored.com/yang/re
 
 ## Features
 
-![code completion] (images/code-completion.gif)
-
 Feature's are here [Features](Features)
+
+_Code Completion_
+
+![code completion] (images/code-completion.gif)
 
 ## Demos
 
