@@ -24,7 +24,7 @@ Use Eclipse Install dialog (Help->Install new software)
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step2.png)
 
-For Eclipse 4.3(Kepler) only Graphiti dependency are required to be specified.
+For Eclipse 4.3(Kepler) only "Emf Compare" and "Graphiti" dependencies are required to be specified.
 
 In opened preference dialog we need to add following repositories:
 * 1. M2E - **`http://download.eclipse.org/technology/m2e/releases`**
