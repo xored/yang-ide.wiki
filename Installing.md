@@ -15,6 +15,7 @@ Use Eclipse Install dialog (Help->Install new software)
 
 * In case your Eclipse version is 4.4(Luna) or greater please continue to step 3.
 * In case your Eclipse is 4.3(Kepler) or lower please continue to step 2. 
+
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
 ## Step 2 - Configuring Eclipse. Prior to 4.4
