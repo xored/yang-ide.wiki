@@ -16,6 +16,8 @@ Use Eclipse Install dialog and specify install location: **`http://dl.xored.com/
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
+**Warning: Please do not click finish in case Eclipse is prior 4.4, Please continue with Step 2**
+
 ## Step 2 - Configuring Eclipse. Prior to 4.4
 
 (!) This step is required only for Eclipse version prior to Eclipse 4.4.
