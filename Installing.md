@@ -11,18 +11,19 @@ YANG-IDE could be installed from repository: **`http://dl.xored.com/yang/release
 
 
 ## Step 1
-Use Eclipse Install dialog and specify install location: **`http://dl.xored.com/yang/releases/1.1.0`**
-(Window->Install new software)
+Use Eclipse Install dialog (Help->Install new software)
 
+* In case your Eclipse version is 4.4(Luna) or greater please continue to step 3.
+* In case your Eclipse is 4.3(Kepler) or lower please continue to step 2. 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
-
-**Warning: Please do not click finish in case Eclipse is prior 4.4, Please continue with Step 2**
 
 ## Step 2 - Configuring Eclipse. Prior to 4.4
 
 (!) This step is required only for Eclipse version prior to Eclipse 4.4.
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step2.png)
+
+For Eclipse 4.3(Kepler) only Graphiti dependency are required to be specified.
 
 In opened preference dialog we need to add following repositories:
 * 1. M2E - **`http://download.eclipse.org/technology/m2e/releases`**
@@ -34,7 +35,7 @@ After all dependencies are added we could apply changes and close preference pag
 
 # Step 3 - Selecting Yang components.
 
-Now we can continue installing Yang-IDE by selecting all items from list.
+Now we can specify install location for Yang-IDE: **`http://dl.xored.com/yang/releases/1.1.0`** and selecting all items from list.
 
 ![](https://github.com/xored/yang-ide/wiki/images/install_step1.png)
 
