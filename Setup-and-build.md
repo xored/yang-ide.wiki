@@ -41,8 +41,8 @@ Navigate to the project `target-platform`, open `com.cisco.yangide.target-platfo
 * Select `Run->Run Configuration...` in the main menu
 * Create a new eclipse application under the category `Eclipse Application`
 * Set MaxPermSize оf the launched JVM to 512m; you can do it in an either way:
-* * Go to Arguments page and add '-XX:MaxPermSize=512m' to VM arguments edit box; you will need to do it each time you create a new launching configuration.
-* * Exit Eclipse, open 'eclipse.ini' and set value of '--launcher.XXMaxPermSize' to '512m'. Restart Eclipse. From that moment every crated launcher will have its maximal PermGen of 512m by default.
+  * Go to Arguments page and add '-XX:MaxPermSize=512m' to VM arguments edit box; you will need to do it each time you create a new launching configuration.
+  * Exit Eclipse, open 'eclipse.ini' and set value of '--launcher.XXMaxPermSize' to '512m'. Restart Eclipse. From that moment every crated launcher will have its maximal PermGen of 512m by default.
 * Click `Run` button
 
 
