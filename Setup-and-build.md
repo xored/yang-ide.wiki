@@ -1,5 +1,5 @@
 # Requirements
-* Eclipse SDK 3.7 or above (prefer the latest [Eclipse 4.4](http://download.eclipse.org/eclipse/downloads/drops4/R-4.4-201406061215/))
+* Eclipse SDK 4.4 or above (prefer the latest Eclipse 4.5)
 * [Java SE Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) 
 * [Apache Maven 3](http://maven.apache.org/download.cgi)
 * [Git](http://git-scm.com/)
